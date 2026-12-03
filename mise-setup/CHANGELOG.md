@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.7](https://github.com/DataLabHell/ci-actions/compare/mise-setup-v1.0.6...mise-setup-v1.0.7) (2026-12-03)
+
+
+### Bug Fixes
+
+* **mise-setup:** bump mise version for lockfile 5 support ([da88ee7](https://github.com/DataLabHell/ci-actions/commit/da88ee72743c0581819fcd12239a9a6c0eafd418))
+* **mise-setup:** release the mise 2026.12.0 default ([7a16d22](https://github.com/DataLabHell/ci-actions/commit/7a16d22a93940e35b43ab9848d86f817d56fbdda))
+
 ## [1.0.6](https://github.com/DataLabHell/ci-actions/compare/mise-setup-v1.0.5...mise-setup-v1.0.6) (2026-12-01)
 
 
