@@ -40,6 +40,13 @@
       "automerge": true
     },
     {
+      "description": "Actions pinned inside an action.yml ship to callers, so their bump is a `fix` that release-please releases. Grouped apart from workflow bumps, which stay `chore`.",
+      "groupName": "action dependencies",
+      "matchManagers": ["github-actions"],
+      "matchFileNames": ["**/action.yml", "**/action.yaml"],
+      "semanticCommitType": "fix"
+    },
+    {
       "description": "Tool patch and minor bumps automerge.",
       "groupName": "mise tools",
       "matchManagers": ["mise"],
