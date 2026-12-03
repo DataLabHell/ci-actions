@@ -125,6 +125,10 @@ To share one tool tree across every repo on the runner instead:
   release-age delay keeps the pin clear of releases whose assets are not
   published yet. The release age of tools in the caller's config is mise's own
   `minimum_release_age` setting.
+- A `mise.lock` written by a newer mise than the default can use a lockfile
+  format the default cannot read. Tools then fail as not in the lockfile. Set
+  `version` to at least the mise that wrote the lock until a `mise-setup`
+  release ships it.
 - `experimental: true` is passed to mise-action because mise needs it for
   features the org's projects use.
 - Pruning keeps the cache small: `mise prune -y` drops versions the config no
