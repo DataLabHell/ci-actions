@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.1](https://github.com/DataLabHell/ci-actions/compare/python/lint-v0.7.0...python/lint-v0.7.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update action dependencies ([a90db95](https://github.com/DataLabHell/ci-actions/commit/a90db9523a755b77f87e2619bd5ea0ebbc6c9fea))
+
 ## [0.7.0](https://github.com/DataLabHell/ci-actions/compare/python/lint-v0.6.0...python/lint-v0.7.0) (2026-09-29)
 
 

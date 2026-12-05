@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/DataLabHell/ci-actions/compare/python/publish-v2.0.0...python/publish-v2.0.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update action dependencies ([a90db95](https://github.com/DataLabHell/ci-actions/commit/a90db9523a755b77f87e2619bd5ea0ebbc6c9fea))
+
 ## [2.0.0](https://github.com/DataLabHell/ci-actions/compare/python/publish-v1.1.0...python/publish-v2.0.0) (2026-11-10)
 
 
