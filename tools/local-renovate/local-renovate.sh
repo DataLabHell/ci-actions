@@ -26,7 +26,7 @@
 set -euo pipefail
 
 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
-image=ghcr.io/renovatebot/renovate:44.255.2
+image=ghcr.io/renovatebot/renovate:44.264.1
 
 # `<engine> run` as the host user, so git accepts the repo and written files stay
 # readable, with the working directory mounted read-only at /repo. Takes the
