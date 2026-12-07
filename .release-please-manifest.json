@@ -5,11 +5,11 @@
   "versioning/from-pyproject": "0.5.0",
   "release/tag-and-alias": "0.5.0",
   "release/github-release": "0.6.0",
-  "python/lint": "0.7.0",
-  "python/test": "0.6.0",
-  "python/publish": "2.0.0",
-  "python/flyte-deploy": "2.0.0",
-  "mise-setup": "1.0.7",
+  "python/lint": "0.7.1",
+  "python/test": "0.6.1",
+  "python/publish": "2.0.1",
+  "python/flyte-deploy": "2.0.1",
+  "mise-setup": "1.0.8",
   "pr-approve-and-merge": "1.1.0",
-  "tools/local-renovate": "1.1.0"
+  "tools/local-renovate": "1.1.1"
 }
