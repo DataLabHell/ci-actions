@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.1](https://github.com/DataLabHell/ci-actions/compare/python/publish-v2.0.0...python/publish-v2.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update action dependencies ([a90db95](https://github.com/DataLabHell/ci-actions/commit/a90db9523a755b77f87e2619bd5ea0ebbc6c9fea))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([91bf83e](https://github.com/DataLabHell/ci-actions/commit/91bf83e77c1c6b057403703cf61176c0eeb56546))
+
 ## [2.0.0](https://github.com/DataLabHell/ci-actions/compare/python/publish-v1.1.0...python/publish-v2.0.0) (2026-11-10)
 
 
