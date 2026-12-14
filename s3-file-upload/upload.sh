@@ -43,7 +43,7 @@ elif [ -z "$PROFILE" ]; then
 else
   # Fail fast when the profile isn't on the runner, rather than with a
   # confusing error deep inside 'aws s3 sync'.
-  if ! aws configure list-profiles 2>/dev/null | grep -qx "$PROFILE"; then
+  if ! grep -qx "$PROFILE" < <(aws configure list-profiles 2>/dev/null); then
     echo "::error::AWS profile '$PROFILE' not found on this runner. Configure it in ~/.aws (config + credentials), pass 'access-key-id' and 'secret-access-key', or drop the 'profile' input to let the AWS CLI resolve credentials itself."
     exit 1
   fi
