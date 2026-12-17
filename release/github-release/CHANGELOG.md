@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/DataLabHell/ci-actions/compare/release/github-release-v0.6.0...release/github-release-v0.6.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update softprops/action-gh-release action to v3.0.6 ([c24121a](https://github.com/DataLabHell/ci-actions/commit/c24121a0f4504872c8db40e4a36d75cd3cf5a70d))
+
 ## [0.6.0](https://github.com/DataLabHell/ci-actions/compare/release/github-release-v0.5.0...release/github-release-v0.6.0) (2026-09-28)
 
 
