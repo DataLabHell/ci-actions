@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.14](https://github.com/DataLabHell/ci-actions/compare/mise-setup-v1.0.13...mise-setup-v1.0.14) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update dependency jdx/mise to v2026.12.12 ([f711aeb](https://github.com/DataLabHell/ci-actions/commit/f711aeb546fe2e93a33cba7f4172413f74d8c7da))
+
 ## [1.0.13](https://github.com/DataLabHell/ci-actions/compare/mise-setup-v1.0.12...mise-setup-v1.0.13) (2026-12-21)
 
 
