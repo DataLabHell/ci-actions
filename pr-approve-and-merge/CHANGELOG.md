@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/DataLabHell/ci-actions/compare/pr-approve-and-merge-v1.1.0...pr-approve-and-merge-v1.1.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update actions/create-github-app-token action to v3.5.0 ([1366f87](https://github.com/DataLabHell/ci-actions/commit/1366f87db07b7b1a16139b9439836b616fb08876))
+
 ## [1.1.0](https://github.com/DataLabHell/ci-actions/compare/pr-approve-and-merge-v1.0.2...pr-approve-and-merge-v1.1.0) (2026-11-10)
 
 
