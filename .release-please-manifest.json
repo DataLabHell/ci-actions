@@ -4,12 +4,12 @@
   "versioning/auto-patch": "0.5.0",
   "versioning/from-pyproject": "0.5.0",
   "release/tag-and-alias": "0.5.0",
-  "release/github-release": "0.6.1",
+  "release/github-release": "0.6.2",
   "python/lint": "0.7.1",
   "python/test": "0.6.1",
   "python/publish": "2.0.1",
   "python/flyte-deploy": "2.0.1",
-  "mise-setup": "1.0.14",
+  "mise-setup": "1.0.15",
   "pr-approve-and-merge": "1.1.1",
   "tools/local-renovate": "1.1.3"
 }
