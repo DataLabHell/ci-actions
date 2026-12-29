@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.4](https://github.com/DataLabHell/ci-actions/compare/local-renovate-v1.1.3...local-renovate-v1.1.4) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/renovatebot/renovate docker tag to v45.56.2 ([36811fc](https://github.com/DataLabHell/ci-actions/commit/36811fc8734737c5b5cdfe4117a7f4064afe76ae))
+* **deps:** update ghcr.io/renovatebot/renovate docker tag to v45.56.3 ([2ad2566](https://github.com/DataLabHell/ci-actions/commit/2ad2566c19509e3f9ecc240cb90b864898f2221b))
+
 ## [1.1.3](https://github.com/DataLabHell/ci-actions/compare/local-renovate-v1.1.2...local-renovate-v1.1.3) (2026-12-21)
 
 
